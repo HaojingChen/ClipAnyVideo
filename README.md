@@ -41,19 +41,28 @@ Every result below came from the same written procedure. GIFs are trimmed and co
 
 <table>
 <tr>
-<th width="33%">Fated Duel</th>
-<th width="33%">Stage &amp; Interview</th>
-<th width="33%">Live Concert</th>
+<th width="50%">Fated Duel</th>
+<th width="50%">Stage &amp; Interview</th>
 </tr>
 <tr>
 <td align="center"><a href="https://haojingchen.github.io/ClipAnyVideo/#showcase"><img src="docs/assets/readme/duel.gif" alt="Club clip: balcony spectator and dancer recast as two characters"></a></td>
 <td align="center"><a href="https://haojingchen.github.io/ClipAnyVideo/#showcase"><img src="docs/assets/readme/cxk.gif" alt="Trainee dance video recast"></a></td>
-<td align="center"><a href="https://haojingchen.github.io/ClipAnyVideo/#showcase"><img src="docs/assets/readme/mj.gif" alt="Concert footage recast"></a></td>
 </tr>
 <tr>
 <td><sub>15 s · 9:16 · 3 shots · 2 characters. Close-up, wide shot and spotlight keep their own depth, blur and light.</sub></td>
 <td><sub>59 s · 16:9 · 9 shots. Interview, dance with a coat taken off mid-move, basketball; costume and props tracked across shots.</sub></td>
+</tr>
+<tr>
+<th width="50%">Live Concert</th>
+<th width="50%">No Ordinary Love</th>
+</tr>
+<tr>
+<td align="center"><a href="https://haojingchen.github.io/ClipAnyVideo/#showcase"><img src="docs/assets/readme/mj.gif" alt="Concert footage recast"></a></td>
+<td align="center"><a href="https://haojingchen.github.io/ClipAnyVideo/#showcase"><img src="docs/assets/readme/nol.gif" alt="Animated short: two characters recast"></a></td>
+</tr>
+<tr>
 <td><sub>50 s · 4:3 · 27 shots. Pyrotechnics, rain lights, crowd cutaways; only the performer is recast.</sub></td>
+<td><sub>15 s · 16:9 · 4 shots · 2 characters. A hand-drawn animated opening; each scene keeps its painted backgrounds and layout.</sub></td>
 </tr>
 </table>
 

@@ -45,8 +45,8 @@
       <a class="btn ghost" href="https://github.com/HaojingChen/ClipAnyVideo"><span lang="en">Star on GitHub</span><span lang="zh">GitHub 上加星</span></a>
     </div>
     <ul class="stats">
-      <li><b>3</b><span lang="en">full clips recast</span><span lang="zh">段完整视频</span></li>
-      <li><b>39</b><span lang="en">shots, one agent</span><span lang="zh">个镜头，一个 Agent</span></li>
+      <li><b>4</b><span lang="en">full clips recast</span><span lang="zh">段完整视频</span></li>
+      <li><b>43</b><span lang="en">shots, one agent</span><span lang="zh">个镜头，一个 Agent</span></li>
       <li><b>1</b><span lang="en">human confirmation</span><span lang="zh">次人工确认</span></li>
     </ul>
   </div>
@@ -73,6 +73,7 @@
     <button role="tab" class="on" data-case="cxk"><span lang="en">Stage + interview</span><span lang="zh">舞台 + 采访</span></button>
     <button role="tab" data-case="mj"><span lang="en">Concert</span><span lang="zh">演唱会</span></button>
     <button role="tab" data-case="duel"><span lang="en">Club, two characters</span><span lang="zh">夜店 · 双人</span></button>
+    <button role="tab" data-case="nol"><span lang="en">Animation, two characters</span><span lang="zh">动画 · 双人</span></button>
   </div>
 
   <div class="case" data-case="duel" hidden>
@@ -148,6 +149,33 @@
         <div><dt><span lang="en">Length</span><span lang="zh">时长</span></dt><dd>50 s · 4:3</dd></div>
         <div><dt><span lang="en">Shots</span><span lang="zh">镜头</span></dt><dd>27</dd></div>
         <div><dt><span lang="en">Characters</span><span lang="zh">角色</span></dt><dd>1</dd></div>
+        <div><dt><span lang="en">Model</span><span lang="zh">模型</span></dt><dd>Wan 3.0 · 720P</dd></div>
+      </dl>
+      <div class="controls">
+        <button data-view="split" class="on"><span lang="en">Split</span><span lang="zh">对比</span></button>
+        <button data-view="before"><span lang="en">Original</span><span lang="zh">原片</span></button>
+        <button data-view="after"><span lang="en">Result</span><span lang="zh">结果</span></button>
+        <button data-sound class="sound" aria-label="Sound"><span class="off">🔇</span><span class="onx">🔊</span></button>
+      </div>
+    </aside>
+  </div>
+  <div class="case" data-case="nol" hidden>
+    <div class="player">
+      <div class="compare" data-compare data-start="50">
+        <video class="before" data-src="media/nol-before.mp4" poster="media/nol-poster.jpg" muted loop playsinline preload="none"></video>
+        <video class="after" data-src="media/nol-after.mp4" poster="media/nol-poster.jpg" muted loop playsinline preload="none"></video>
+        <div class="handle"><span></span></div>
+        <span class="tag l"><span lang="en">Original</span><span lang="zh">原片</span></span>
+        <span class="tag r">ClipAnyVideo</span>
+      </div>
+    </div>
+    <aside class="meta">
+      <h3><span lang="en">No Ordinary Love</span><span lang="zh">非凡之爱</span></h3>
+      <p><span lang="en">The opening of a hand-drawn animated short: a window, a poppy field, a top-down shot inside a heart, and a walk down the street. Both leads become anime characters, while every painted background and layout stays as it was.</span><span lang="zh">一部手绘动画短片的开场：窗前、花海、俯拍爱心和街头独行四个镜头。两位主角换成动漫角色，手绘背景和构图都保持原样。</span></p>
+      <dl>
+        <div><dt><span lang="en">Length</span><span lang="zh">时长</span></dt><dd>15 s · 16:9</dd></div>
+        <div><dt><span lang="en">Shots</span><span lang="zh">镜头</span></dt><dd>4</dd></div>
+        <div><dt><span lang="en">Characters</span><span lang="zh">角色</span></dt><dd>2</dd></div>
         <div><dt><span lang="en">Model</span><span lang="zh">模型</span></dt><dd>Wan 3.0 · 720P</dd></div>
       </dl>
       <div class="controls">

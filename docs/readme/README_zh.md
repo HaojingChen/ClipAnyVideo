@@ -41,19 +41,28 @@ ClipAnyVideo 是一套让编程 Agent 从头做到尾的流程：切分镜头、
 
 <table>
 <tr>
-<th width="33%">宿命对决</th>
-<th width="33%">舞台与采访</th>
-<th width="33%">演唱会</th>
+<th width="50%">宿命对决</th>
+<th width="50%">舞台与采访</th>
 </tr>
 <tr>
 <td align="center"><a href="https://haojingchen.github.io/ClipAnyVideo/#showcase"><img src="../assets/readme/duel.gif" alt="夜店片段，二楼观众和舞者换成两个角色"></a></td>
 <td align="center"><a href="https://haojingchen.github.io/ClipAnyVideo/#showcase"><img src="../assets/readme/cxk.gif" alt="练习生舞蹈视频替换"></a></td>
-<td align="center"><a href="https://haojingchen.github.io/ClipAnyVideo/#showcase"><img src="../assets/readme/mj.gif" alt="演唱会片段替换"></a></td>
 </tr>
 <tr>
 <td><sub>15 秒 · 9:16 · 3 个镜头 · 2 个角色。近景、远景和聚光镜头各自保留原有的景深、虚化和光线。</sub></td>
 <td><sub>59 秒 · 16:9 · 9 个镜头。采访、中途脱外套的舞蹈和篮球，服装和道具状态在各镜头间保持连贯。</sub></td>
+</tr>
+<tr>
+<th width="50%">演唱会</th>
+<th width="50%">非凡之爱</th>
+</tr>
+<tr>
+<td align="center"><a href="https://haojingchen.github.io/ClipAnyVideo/#showcase"><img src="../assets/readme/mj.gif" alt="演唱会片段替换"></a></td>
+<td align="center"><a href="https://haojingchen.github.io/ClipAnyVideo/#showcase"><img src="../assets/readme/nol.gif" alt="动画短片，两个角色替换"></a></td>
+</tr>
+<tr>
 <td><sub>50 秒 · 4:3 · 27 个镜头。烟火、雨幕灯光、观众镜头，只替换表演者。</sub></td>
+<td><sub>15 秒 · 16:9 · 4 个镜头 · 2 个角色。手绘动画的开场，每个场景保留原有的手绘背景和构图。</sub></td>
 </tr>
 </table>
 
