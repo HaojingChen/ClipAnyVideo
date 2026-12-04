@@ -53,7 +53,7 @@ ClipAnyVideo 是一套让编程 Agent 从头做到尾的流程：切分镜头、
 <tr>
 <td><sub>15 秒 · 9:16 · 3 个镜头 · 2 个角色。近景、远景和聚光镜头各自保留原有的景深、虚化和光线。</sub></td>
 <td><sub>59 秒 · 16:9 · 9 个镜头。采访、中途脱外套的舞蹈和篮球，服装和道具状态在各镜头间保持连贯。</sub></td>
-<td><sub>30 秒 · 4:3 · 17 个镜头。烟火、雨幕灯光、观众镜头，只替换表演者。</sub></td>
+<td><sub>50 秒 · 4:3 · 27 个镜头。烟火、雨幕灯光、观众镜头，只替换表演者。</sub></td>
 </tr>
 </table>
 
@@ -71,8 +71,8 @@ ClipAnyVideo 是一套让编程 Agent 从头做到尾的流程：切分镜头、
 </tr>
 <tr>
 <td><img src="../assets/pipeline/source.jpg" width="90"></td>
-<td><img src="../assets/pipeline/blue-head.jpg" width="120"></td>
-<td><img src="../assets/pipeline/blue-turnaround.jpg" width="160"></td>
+<td><img src="../assets/pipeline/blue-head.jpg" width="170"></td>
+<td><img src="../assets/pipeline/blue-turnaround.jpg" width="170"></td>
 <td><img src="../assets/pipeline/guide-1.jpg" width="80"></td>
 <td><img src="../assets/pipeline/guide-2.jpg" width="80"></td>
 <td><img src="../assets/pipeline/guide-3.jpg" width="80"></td>

@@ -53,7 +53,7 @@ Every result below came from the same written procedure. GIFs are trimmed and co
 <tr>
 <td><sub>15 s · 9:16 · 3 shots · 2 characters. Close-up, wide shot and spotlight keep their own depth, blur and light.</sub></td>
 <td><sub>59 s · 16:9 · 9 shots. Interview, dance with a coat taken off mid-move, basketball; costume and props tracked across shots.</sub></td>
-<td><sub>30 s · 4:3 · 17 shots. Pyrotechnics, rain lights, crowd cutaways; only the performer is recast.</sub></td>
+<td><sub>50 s · 4:3 · 27 shots. Pyrotechnics, rain lights, crowd cutaways; only the performer is recast.</sub></td>
 </tr>
 </table>
 
@@ -71,8 +71,8 @@ One shot from *Fated Duel*, with the files the agent actually produced:
 </tr>
 <tr>
 <td><img src="docs/assets/pipeline/source.jpg" width="90"></td>
-<td><img src="docs/assets/pipeline/blue-head.jpg" width="120"></td>
-<td><img src="docs/assets/pipeline/blue-turnaround.jpg" width="160"></td>
+<td><img src="docs/assets/pipeline/blue-head.jpg" width="170"></td>
+<td><img src="docs/assets/pipeline/blue-turnaround.jpg" width="170"></td>
 <td><img src="docs/assets/pipeline/guide-1.jpg" width="80"></td>
 <td><img src="docs/assets/pipeline/guide-2.jpg" width="80"></td>
 <td><img src="docs/assets/pipeline/guide-3.jpg" width="80"></td>
