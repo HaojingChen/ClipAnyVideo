@@ -5,6 +5,9 @@
   setLang(saved || ((navigator.language || '').toLowerCase().startsWith('zh') ? 'zh' : 'en'));
   document.getElementById('lang').onclick = () => setLang(root.dataset.lang === 'zh' ? 'en' : 'zh');
 
+  const themeBtn = document.getElementById('theme');
+  themeBtn.onclick = () => { const t = root.dataset.theme === 'light' ? 'dark' : 'light'; root.dataset.theme = t; localStorage.setItem('cav-theme', t); };
+
   const load = v => { if (v.dataset.src && !v.src) { v.src = v.dataset.src; v.preload = 'auto'; } };
 
   // Before/after comparison: drag divider, keep the two videos in sync.
@@ -43,6 +46,15 @@
   }), { threshold: 0.35 });
   document.querySelectorAll('[data-compare]').forEach(b => { if (!b.closest('[hidden]')) io.observe(b); });
   document.querySelectorAll('.pipeline video').forEach(v => io.observe(v));
+
+  // Pipeline: keep the depth video on the shot's clock; switch character sheets.
+  document.querySelectorAll('[data-sync]').forEach(g => {
+    const [lead, ...rest] = g.querySelectorAll('video');
+    lead.addEventListener('timeupdate', () => rest.forEach(v => { if (Math.abs(v.currentTime - lead.currentTime) > 0.08) v.currentTime = lead.currentTime; }));
+  });
+  document.querySelectorAll('[data-sheets]').forEach(box => box.querySelectorAll('.who button').forEach(b => b.onclick = () => {
+    box.querySelectorAll('[data-who]').forEach(x => x.classList.toggle('on', x.dataset.who === b.dataset.who));
+  }));
 
   // Showcase tabs
   const tabs = document.querySelectorAll('.tabs button');
